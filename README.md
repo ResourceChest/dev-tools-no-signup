@@ -72,6 +72,7 @@ A curated list of free developer tools that work instantly -- no account creatio
 - [**UUID Generator**](https://www.uuidgenerator.net/) - Generate UUIDs (v1, v4, and more) individually or in bulk, ready to copy.
 - [**Lorem Ipsum Generator**](https://www.lipsum.com/) - Generate placeholder text in paragraphs, sentences, or words for mockups and design.
 - [**Mockaroo**](https://www.mockaroo.com/) - Generate realistic test data in CSV, JSON, SQL, and other formats with customizable schemas. Basic use requires no signup.
+- [**DataSimula**](https://datasimula.com/) - Generate linked fictional tables in the browser and export repeatable fixtures as CSV, JSON, JSONL, or SQLite SQL without signing up.
 - [**crontab.guru**](https://crontab.guru/) - A cron schedule expression editor that translates cron syntax into plain English and vice versa.
 - [**readme.so**](https://readme.so/) - Build a project README quickly using pre-built sections that you drag, drop, and edit.
 - [**gitignore.io**](https://www.toptal.com/developers/gitignore) - Generate `.gitignore` files for any combination of operating systems, IDEs, and programming languages.
