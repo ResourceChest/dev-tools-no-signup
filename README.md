@@ -122,6 +122,7 @@ A curated list of free developer tools that work instantly -- no account creatio
 - [**Can I Use**](https://caniuse.com/) - Up-to-date browser compatibility tables for HTML, CSS, JavaScript, and web platform features.
 - [**Bundlephobia**](https://bundlephobia.com/) - Find the cost of adding an npm package to your bundle -- see size, download time, and composition.
 - [**npm trends**](https://npmtrends.com/) - Compare npm package download counts over time to evaluate popularity and make informed choices.
+- [**Threebits token cost calculator**](https://threebits.ai/blog/llm-token-cost-calculator) - Estimate batch API costs for GPT-OSS and Qwen models using request volume, input tokens, cache reads, and output tokens.
 
 ## More from ResourceChest
 
