@@ -105,7 +105,6 @@ A curated list of free developer tools that work instantly -- no account creatio
 - [**Flexbox Froggy**](https://flexboxfroggy.com/) - Learn CSS flexbox interactively by writing CSS to guide a frog to its lily pad.
 - [**CSS Gradient Generator**](https://cssgradient.io/) - Create linear and radial CSS gradients visually with a color picker and copy the resulting CSS.
 - [**Animista**](https://animista.net/) - Browse, customize, and generate CSS animations on demand with live previews and ready-to-use code.
-- [**Clippy**](https://bennettfeely.com/clippy/) - A CSS `clip-path` maker that lets you create complex shapes visually and export the CSS.
 
 ## DNS & Network
 
