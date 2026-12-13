@@ -48,6 +48,7 @@ A curated list of free developer tools that work instantly -- no account creatio
 - [**Hoppscotch**](https://hoppscotch.io/) - An open-source API development ecosystem for designing, testing, and documenting APIs directly in the browser.
 - [**ReqBin**](https://reqbin.com/) - Send HTTP requests online and inspect responses. Supports REST, SOAP, and raw HTTP methods.
 - [**httpbin.org**](https://httpbin.org/) - A simple HTTP request and response service for testing clients, debugging, and experimenting with HTTP.
+- [**TidalFrame AI**](https://tidalframe.ai/agents) - Test JSON assertions against three read-only simulations, including a double booking that leaves the passenger count unchanged.
 - [**Webhook.site**](https://webhook.site/) - Instantly inspect, test, and debug incoming webhooks and HTTP requests with a unique temporary URL.
 - [**curl converter**](https://curlconverter.com/) - Convert curl commands to Python, JavaScript, Go, PHP, and dozens of other languages instantly.
 
