@@ -33,7 +33,7 @@ A curated list of free developer tools that work instantly -- no account creatio
 
 - [**JSONLint**](https://jsonlint.com/) - A JSON validator that checks your JSON syntax and highlights errors with helpful messages.
 - [**JSON Formatter & Validator**](https://jsonformatter.curiousconcept.com/) - Format, validate, and minify JSON data with configurable indentation and RFC compliance checks.
-- [**jq play**](https://jqplay.org/) - An online playground for jq, the command-line JSON processor. Write and test jq filters in the browser.
+- [**jq play**](https://play.jqlang.org/) - An online playground for jq, the command-line JSON processor. Write and test jq filters in the browser.
 - [**JSON Crack**](https://jsoncrack.com/) - Visualize JSON data as interactive graphs and tree diagrams to understand complex structures at a glance.
 - [**JSON Path Finder**](https://jsonpathfinder.com/) - Paste JSON and click on any value to get its path, making it easy to write selectors for deeply nested data.
 
