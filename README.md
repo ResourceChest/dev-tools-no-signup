@@ -74,6 +74,7 @@ A curated list of free developer tools that work instantly -- no account creatio
 - [**Mockaroo**](https://www.mockaroo.com/) - Generate realistic test data in CSV, JSON, SQL, and other formats with customizable schemas. Basic use requires no signup.
 - [**crontab.guru**](https://crontab.guru/) - A cron schedule expression editor that translates cron syntax into plain English and vice versa.
 - [**readme.so**](https://readme.so/) - Build a project README quickly using pre-built sections that you drag, drop, and edit.
+- [**RepoReady README Checker**](https://ozgungul09.github.io/RepoReady/readme-checker.html) - Check a Markdown draft for project purpose, setup, usage and contribution instructions directly in your browser.
 - [**gitignore.io**](https://www.toptal.com/developers/gitignore) - Generate `.gitignore` files for any combination of operating systems, IDEs, and programming languages.
 - [**Carbon**](https://carbon.now.sh/) - Create and share beautiful images of your source code with customizable themes, fonts, and window styles.
 - [**Ray.so**](https://ray.so/) - Generate elegant code screenshots with syntax highlighting, dark mode, and gradient backgrounds.
