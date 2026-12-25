@@ -82,6 +82,7 @@ A curated list of free developer tools that work instantly -- no account creatio
 
 - [**Diffchecker**](https://www.diffchecker.com/) - Compare text, images, PDFs, and folders online to find differences instantly.
 - [**Text Compare**](https://text-compare.com/) - A simple side-by-side text comparison tool that highlights every difference between two inputs.
+- [**FreeEverydayTools Text Compare**](https://tools.tekhash.com/tools/text-compare/) - Compare two blocks of text line by line in the browser without signing in.
 - [**Meld**](https://meldmerge.org/) - A visual diff and merge tool for files and directories. Free and open-source desktop application.
 
 ## Diagramming & Visualization
